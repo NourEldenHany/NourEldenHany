@@ -1,4 +1,4 @@
-# 👋 Welcome to my GitHub Profile!
+# 👋 Welcome to My GitHub Profile!
 
 <h3 align="center">
   Nour Elden Hany | Software Engineer
@@ -6,63 +6,84 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=.NET+Backend+Developer;Software+Engineer;Building+Reliable+Backend+Systems;Exploring+System+Design+%26+DevOps&font=Fira+Code&center=true&width=600&height=45&color=36BCF7&vCenter=true&size=20" />
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=.NET+Backend+Developer;ASP.NET+Core+Engineer;Full-Stack+.NET+%26+Angular+Developer;Building+Reliable+Software+Systems&font=Fira+Code&center=true&width=650&height=45&color=36BCF7&vCenter=true&size=20" />
   </a>
 </p>
 
 ## 🚀 About Me
 
-I'm a Software Engineer with **2+ years of hands-on experience** building backend systems and web applications, primarily using **C# and ASP.NET Core**.
+I'm a Software Engineer specializing in **C#, .NET, and ASP.NET Core**, with professional experience building backend systems and web applications.
 
-My experience includes designing and developing RESTful APIs, implementing authentication and authorization, working with relational and non-relational databases, and integrating real-time communication and background processing.
+I have experience designing RESTful APIs, implementing authentication and authorization, working with relational and NoSQL databases, and integrating real-time communication and background processing.
 
-- 💻 .NET Backend Developer focused on ASP.NET Core and C#.
-- 🏗️ Interested in Software Architecture, System Design, and scalable backend systems.
-- ⚙️ Experienced with Docker, CI/CD, Linux, and deployment workflows.
-- 🌐 Exploring frontend development with React and Next.js.
-- 🤝 Former Chapter Lead at DSC Community – El Shorouk Academy.
-- 🎓 Former Programming Instructor at PlanIT Software School.
+I'm also expanding my full-stack capabilities with **Angular, TypeScript, and modern frontend development**, allowing me to build complete web applications.
 
-I'm continuously improving my engineering skills and exploring technologies that help me build reliable, maintainable software.
+- 💻 Focused on Backend Engineering with C# and ASP.NET Core.
+- 🏗️ Interested in Software Architecture, System Design, and scalable applications.
+- 🌐 Building full-stack applications using Angular and .NET.
+- ⚙️ Familiar with DevOps fundamentals, CI/CD, Linux, and deployment workflows.
+- 🔐 Interested in application security, performance, and maintainable code.
+- 🎓 B.Sc. in Computer Science – El Shorouk Academy.
+
+## 🎯 Professional Interests & Target Roles
+
+I'm interested in opportunities where I can contribute to software development, backend engineering, and full-stack application development.
+
+- .NET Backend Developer
+- ASP.NET Core Developer
+- C# Software Engineer
+- Backend Software Engineer
+- Junior / Associate Software Engineer
+- Full-Stack .NET Developer (Angular)
+- Junior Full-Stack Developer
+- Junior DevOps Engineer / DevOps Intern
+
+My primary career focus is **.NET Backend Engineering**, while continuing to grow toward Full-Stack .NET development.
 
 ## 🛠️ Tech Stack
 
 ### Backend Development
+
 <p>
   <img src="https://skillicons.dev/icons?i=cs,dotnet" />
 </p>
 
-**C# · .NET · ASP.NET Core · Web API · Entity Framework Core · LINQ · SignalR · Hangfire**
+**C# · .NET · ASP.NET Core · Web API · Entity Framework Core · LINQ · REST APIs · SignalR · Hangfire · JWT Authentication · Dependency Injection**
 
 ### Databases & Caching
+
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
 </p>
 
-**SQL Server · PostgreSQL · MySQL · MongoDB · Redis**
+**PostgreSQL · SQL Server · MySQL · MongoDB · Redis**
 
 ### Frontend Development
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,nextjs,bootstrap,tailwind" />
 </p>
 
-**HTML · CSS · JavaScript · TypeScript · React · Next.js · Bootstrap · Tailwind CSS**
+**HTML · CSS · JavaScript · TypeScript · Angular · RxJS · React · Next.js · Bootstrap · Tailwind CSS**
 
-### DevOps & Tools
+### DevOps & Development Tools
+
 <p>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,nginx,git,github,postman" />
 </p>
 
-**Docker · Docker Compose · Kubernetes · GitHub Actions · Linux · Nginx · Git · GitHub · Postman · Swagger**
+**Git · GitHub · Docker · Linux · GitHub Actions · CI/CD Fundamentals · Postman · Swagger / OpenAPI**
 
-## 📌 Areas of Interest
+## 📌 Engineering Interests
 
 - Software Architecture & Design Patterns
+- Clean Architecture & Vertical Slice Architecture
 - System Design & Distributed Systems
-- Database Design & Performance
+- Database Design, Indexing & Performance
+- Authentication, Authorization & Application Security
 - Microservices & Event-Driven Architecture
-- DevOps & CI/CD Automation
-- Reliable and Maintainable Backend Engineering
+- DevOps, CI/CD & Deployment Automation
+- Building Reliable and Maintainable Software
 
 ## 🤝 Connect With Me
 
