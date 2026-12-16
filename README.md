@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.herokuapp.com">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=.NET+Backend+Developer;ASP.NET+Core+Engineer;Full-Stack+.NET+%26+Angular+Developer;Building+Reliable+Software+Systems&font=Fira+Code&center=true&width=650&height=45&color=36BCF7&vCenter=true&size=20" />
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Full-Stack+.NET+%26+Angular+Developer;Node.js+%26+Next.js+Developer;Building+Reliable+Software+Systems&font=Fira+Code&center=true&width=650&height=45&color=36BCF7&vCenter=true&size=20" />
   </a>
 </p>
 
@@ -16,11 +16,11 @@ I'm a Software Engineer specializing in **C#, .NET, and ASP.NET Core**, with pro
 
 I have experience designing RESTful APIs, implementing authentication and authorization, working with relational and NoSQL databases, and integrating real-time communication and background processing.
 
-I'm also expanding my full-stack capabilities with **Angular, TypeScript, and modern frontend development**, allowing me to build complete web applications.
+I'm also expanding my full-stack capabilities with **Angular, TypeScript, Node.js, and Next.js**, allowing me to build complete web applications across different technology stacks.
 
 - 💻 Focused on Backend Engineering with C# and ASP.NET Core.
 - 🏗️ Interested in Software Architecture, System Design, and scalable applications.
-- 🌐 Building full-stack applications using Angular and .NET.
+- 🌐 Building full-stack applications using .NET, Angular, Node.js, and Next.js.
 - ⚙️ Familiar with DevOps fundamentals, CI/CD, Linux, and deployment workflows.
 - 🔐 Interested in application security, performance, and maintainable code.
 - 🎓 B.Sc. in Computer Science – El Shorouk Academy.
@@ -35,20 +35,21 @@ I'm interested in opportunities where I can contribute to software development, 
 - Backend Software Engineer
 - Junior / Associate Software Engineer
 - Full-Stack .NET Developer (Angular)
+- Full-Stack JavaScript Developer (Node.js / Next.js)
 - Junior Full-Stack Developer
 - Junior DevOps Engineer / DevOps Intern
 
-My primary career focus is **.NET Backend Engineering**, while continuing to grow toward Full-Stack .NET development.
+My primary career focus is **.NET Backend Engineering**, while continuing to grow toward Full-Stack development across both .NET and JavaScript ecosystems.
 
 ## 🛠️ Tech Stack
 
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs" />
 </p>
 
-**C# · .NET · ASP.NET Core · Web API · Entity Framework Core · LINQ · REST APIs · SignalR · Hangfire · JWT Authentication · Dependency Injection**
+**C# · .NET · ASP.NET Core · Node.js · Web API · Entity Framework Core · LINQ · REST APIs · SignalR · Hangfire · JWT Authentication · Dependency Injection**
 
 ### Databases & Caching
 
